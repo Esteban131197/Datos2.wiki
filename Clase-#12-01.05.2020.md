@@ -1,0 +1,1 @@
+No hubo clase por ser el dia del trabajador.
