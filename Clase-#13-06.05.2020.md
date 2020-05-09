@@ -1,0 +1,1 @@
+Se da explicacion respecto al proyecto, y se sigue con el repaso de temas.
