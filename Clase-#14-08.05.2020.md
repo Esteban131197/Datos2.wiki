@@ -1,0 +1,1 @@
+Ultima clase de repaso, se vieron temas como UML, diagramas de clases, sus orientaciones y aplicaciones.
